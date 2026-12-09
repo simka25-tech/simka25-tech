@@ -37,28 +37,6 @@ I build Android apps in **Kotlin**, desktop utilities in **Rust + Tauri**, and b
 
 ---
 
-## 🚀 Избранные проекты / Featured Projects
-
-<div align="center">
-<a href="https://github.com/simka25-tech/SonoraPlayer">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=simka25-tech&repo=SonoraPlayer&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="SonoraPlayer"/>
-</a>
-<a href="https://github.com/simka25-tech/turbina-game-booster">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=simka25-tech&repo=turbina-game-booster&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="turbina-game-booster"/>
-</a>
-<a href="https://github.com/simka25-tech/orangepi-camera">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=simka25-tech&repo=orangepi-camera&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="orangepi-camera"/>
-</a>
-<a href="https://github.com/simka25-tech/YTMusicDL">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=simka25-tech&repo=YTMusicDL&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="YTMusicDL"/>
-</a>
-<a href="https://github.com/simka25-tech/kurator-bot">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=simka25-tech&repo=kurator-bot&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="kurator-bot"/>
-</a>
-</div>
-
----
-
 ## 📊 Статистика / Stats
 
 <div align="center">
