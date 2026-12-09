@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24&height=200&section=header&text=simka25-tech&fontSize=52&fontColor=f7f5f5&animation=twinkling&fontAlignY=35&desc=Kotlin%20%E2%80%A2%20Rust%20%E2%80%A2%20Python%20%E2%80%A2%20Android&descSize=20&descAlignY=55"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24&height=200&section=header&text=%E2%84%8B%C3%B5%E2%82%A5%C3%A0%E2%84%A2&fontSize=52&fontColor=f7f5f5&animation=twinkling&fontAlignY=35&desc=Kotlin%20%E2%80%A2%20Rust%20%E2%80%A2%20Python%20%E2%80%A2%20Android&descSize=20&descAlignY=55"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=8E54E9&center=true&vCenter=true&width=600&lines=Android+%26+Kotlin+developer;Rust+%2B+Tauri+enthusiast;Python+bots+and+automation;Compose+Multiplatform+UI;Home+lab+on+Orange+Pi" alt="Typing SVG"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=8E54E9&center=true&vCenter=true&width=600&lines=Android+%26+Kotlin+developer;Rust+%2B+Tauri+enthusiast;Python+bots+and+automation;Compose+Multiplatform+UI" alt="Typing SVG"/></a>
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=simka25-tech&style=for-the-badge&color=8E54E9&label=PROFILE+VIEWS" alt="Profile views"/>
@@ -13,13 +13,11 @@
 
 ## 👨‍💻 Обо мне / About me
 
-🇷🇺 **Привет!** Я разработчик, который любит нативный код и аккуратные интерфейсы.
+**Привет!** Я разработчик, который любит нативный код и аккуратные интерфейсы.
 Пишу Android-приложения на **Kotlin**, десктопные утилиты на **Rust + Tauri** и ботов на **Python**.
-Дома крутится собственный мини-сервер на Orange Pi — с камерами, музыкой и автоматизацией.
 
-🇬🇧 **Hi!** I'm a developer who loves native code and clean interfaces.
+**Hi!** I'm a developer who loves native code and clean interfaces.
 I build Android apps in **Kotlin**, desktop utilities in **Rust + Tauri**, and bots in **Python**.
-At home I run a little Orange Pi server — cameras, music, and automation.
 
 ---
 
